@@ -1,0 +1,7 @@
+{
+    "errors": {
+        "errorCode": "10051",
+        "errorDescription": "Invalid card number",
+        "errorGroup": "VALIDATION"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "data": {
+        "id": 9001,
+        "status": "ACTIVE",
+        "name": "Test Product",
+        "description": "Test product description",
+        "price": 49.99,
+        "stock": 100,
+        "soldCount": 5,
+        "enabledInstallments": "1,2,3",
+        "expireDate": "2026-06-01T00:00:00",
+        "token": "pbl-token-abc",
+        "url": "https://sbx-payment.odero.az/pbl-token-abc",
+        "qrCodeUrl": "https://sbx-payment.odero.az/qr/pbl-token-abc"
+    },
+    "errors": null
+}

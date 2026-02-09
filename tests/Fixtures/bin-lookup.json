@@ -1,0 +1,12 @@
+{
+    "data": {
+        "binNumber": "450803",
+        "cardType": "CREDIT_CARD",
+        "cardAssociation": "VISA",
+        "cardBrand": "Bonus",
+        "bankName": "Kapital Bank",
+        "bankCode": 101,
+        "commercial": false
+    },
+    "errors": null
+}

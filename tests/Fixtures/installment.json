@@ -1,0 +1,26 @@
+{
+    "data": {
+        "binNumber": "450803",
+        "price": 100.0,
+        "cardType": "CREDIT_CARD",
+        "cardAssociation": "VISA",
+        "cardBrand": "Bonus",
+        "bankName": "Kapital Bank",
+        "bankCode": 101,
+        "force3ds": false,
+        "commercial": false,
+        "installmentPrices": [
+            {
+                "installmentNumber": 1,
+                "installmentPrice": 100.0,
+                "totalPrice": 100.0
+            },
+            {
+                "installmentNumber": 3,
+                "installmentPrice": 34.5,
+                "totalPrice": 103.5
+            }
+        ]
+    },
+    "errors": null
+}

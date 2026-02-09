@@ -1,0 +1,17 @@
+{
+    "data": {
+        "id": 7001,
+        "conversationId": "partial-refund-conv",
+        "createdDate": "2026-01-16T15:00:00",
+        "status": "SUCCESS",
+        "isAfterSettlement": false,
+        "refundPrice": 30.0,
+        "refundBankPrice": 30.0,
+        "refundWalletPrice": 0.0,
+        "refundDestinationType": "CARD",
+        "currency": "AZN",
+        "paymentTransactionId": 99,
+        "paymentId": 12345
+    },
+    "errors": null
+}

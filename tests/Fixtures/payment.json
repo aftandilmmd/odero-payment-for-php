@@ -1,0 +1,42 @@
+{
+    "data": {
+        "id": 12345,
+        "conversationId": "conv-123",
+        "orderId": "order-456",
+        "price": 100.0,
+        "paidPrice": 100.0,
+        "walletPrice": 0.0,
+        "installment": 1,
+        "paymentStatus": "SUCCESS",
+        "paymentType": "CARD_PAYMENT",
+        "paymentGroup": "PRODUCT",
+        "paymentPhase": "AUTH",
+        "currency": "AZN",
+        "isThreeDS": false,
+        "merchantCommissionRate": 0.0,
+        "merchantCommissionRateAmount": 0.0,
+        "pfCommissionRateAmount": 1.5,
+        "cardUserKey": "card-user-key-abc",
+        "cardToken": "card-token-xyz",
+        "paidWithStoredCard": false,
+        "binNumber": "450803",
+        "lastFourDigits": "4509",
+        "cardType": "CREDIT_CARD",
+        "cardAssociation": "VISA",
+        "cardBrand": "Bonus",
+        "cardHolderName": "Test User",
+        "buyerId": 1001,
+        "createdDate": "2026-01-15T10:30:00",
+        "paymentTransactions": [
+            {
+                "id": 99,
+                "name": "Test Product",
+                "price": 100.0,
+                "paidPrice": 100.0,
+                "transactionStatus": 2,
+                "blockageResolvedDate": "2026-01-22T10:30:00"
+            }
+        ]
+    },
+    "errors": null
+}

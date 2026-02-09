@@ -1,0 +1,20 @@
+{
+    "items": [
+        {
+            "cardUserKey": "card-user-key-abc",
+            "cardToken": "card-token-xyz",
+            "cardAlias": "My Visa Card",
+            "binNumber": "450803",
+            "lastFourDigits": "4509",
+            "cardType": "CREDIT_CARD",
+            "cardAssociation": "VISA",
+            "cardBrand": "Bonus",
+            "cardBankName": "Kapital Bank",
+            "cardHolderName": "Test User"
+        }
+    ],
+    "totalSize": 1,
+    "size": 10,
+    "data": null,
+    "errors": null
+}

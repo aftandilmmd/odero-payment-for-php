@@ -1,0 +1,23 @@
+{
+    "data": {
+        "id": 5001,
+        "conversationId": "refund-conv-123",
+        "createdDate": "2026-01-16T14:00:00",
+        "status": "SUCCESS",
+        "refundPrice": 100.0,
+        "refundBankPrice": 100.0,
+        "refundWalletPrice": 0.0,
+        "refundType": "REFUND",
+        "refundDestinationType": "CARD",
+        "paymentId": 12345,
+        "currency": "AZN",
+        "paymentTransactionRefunds": [
+            {
+                "id": 6001,
+                "refundPrice": 100.0,
+                "paymentTransactionId": 99
+            }
+        ]
+    },
+    "errors": null
+}

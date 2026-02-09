@@ -1,0 +1,17 @@
+{
+    "data": {
+        "id": 8001,
+        "merchantId": 100,
+        "cardUserKey": "sub-card-user-key",
+        "cardToken": "sub-card-token",
+        "price": "29.99",
+        "periodType": "30",
+        "description": "Monthly Plan",
+        "nochargeDayCount": "7",
+        "nextPaymentDate": "2026-02-15",
+        "status": 0,
+        "retryCount": 0,
+        "retryDate": null
+    },
+    "errors": null
+}

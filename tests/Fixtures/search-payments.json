@@ -1,0 +1,20 @@
+{
+    "items": [
+        {
+            "id": 12345,
+            "orderId": "order-456",
+            "price": 100.0,
+            "paymentStatus": "SUCCESS"
+        },
+        {
+            "id": 12346,
+            "orderId": "order-457",
+            "price": 50.0,
+            "paymentStatus": "SUCCESS"
+        }
+    ],
+    "totalSize": 2,
+    "size": 10,
+    "data": null,
+    "errors": null
+}
