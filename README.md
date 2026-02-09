@@ -1,3 +1,5 @@
+**English** | [Türkçe](README.tr.md) | [Azərbaycanca](README.az.md)
+
 # OderoPay for PHP
 
 Framework-agnostic [OderoPay](https://developer.oderopay.com.tr/az) payment gateway integration for PHP. Supports both Azerbaijan (`odero.az`) and Turkey (`oderopay.com.tr`) regions with sandbox and live environments.
